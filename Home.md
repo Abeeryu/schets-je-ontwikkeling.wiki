@@ -12,7 +12,7 @@
 
 ![Media (1)](https://github.com/Abeeryu/schets-je-ontwikkeling/assets/144008500/b36b5a8f-36f4-4a5d-8b17-1578b74f314c)
 
-Mijn gekozen schets:
+## Mijn gekozen schets:
 
 ![Media](https://github.com/Abeeryu/schets-je-ontwikkeling/assets/144008500/e404081a-beaa-45ed-8c8f-ae3b5ac02b56)
 
